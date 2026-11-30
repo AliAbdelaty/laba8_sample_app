@@ -5,8 +5,8 @@ This is the sample application for the
 Learn Web Development with Rails*](https://www.railstutorial.org/)
 by [Michael Hartl](https://www.michaelhartl.com/).
 
-Lab 7: the app is finished up to the end of **Chapter 7, "Sign Up"**
-(user profile page with a Gravatar, signup form with error messages, flash, and production settings). It runs on Ruby 2.2.6 + Rails 5.0.1.
+Lab 8: the app is finished up to the end of **Chapter 8, "Basic Login"**
+(signup from Chapter 7, plus login with a temporary session, logout, layout links that change when logged in, an Account dropdown and a mobile hamburger menu). It runs on Ruby 2.2.6 + Rails 5.0.1.
 
 ## License
 
